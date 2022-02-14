@@ -17,7 +17,7 @@ C++ x86 게임 엔진
 * [ASSIMP (Open Asset Import Library)](https://assimp.org/): 3D 모델 및 애니메이션을 로드합니다.
 * [nothings/stb](https://github.com/nothings/stb): 다양한 포맷의 이미지를 처리합니다.
 * [GLFW](https://www.glfw.org/): OpenGL 컨텍스트의 그래픽 창을 만들며 창 이벤트(마우스/키보드 등)를 수령합니다.
-* [GLAD](https://glad.dav1d.de/): GL 라이브러리에 대하여 C/C++ 바인딩합니다. 여러 플랫폼을 대상으로 하려는 경우, GLAD를 다른 버전으로 만들어 파일을 교체해야 합니다.
+* [GLAD](https://glad.dav1d.de/): GL 라이브러리에 대하여 공통 이름으로 접근하도록 C/C++ 바인딩합니다. 여러 플랫폼을 대상으로 하려는 경우, GLAD를 다른 버전으로 만들어 파일을 교체해야 합니다.
 * [PortAudio](http://www.portaudio.com/): 음성 출력 장치를 찾아 PCM 데이터를 재생합니다.
 * [FFmpeg](https://www.ffmpeg.org/): 오디오 데이터 해독/리샘플링을 합니다.
 
