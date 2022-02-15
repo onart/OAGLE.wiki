@@ -10,7 +10,7 @@ C++ x86 게임 엔진
 * 수학 모듈
 * [오디오 재생 모듈](https://github.com/onart/OAGLE/wiki/오디오-재생-모듈)
 * 카메라
-* 입력
+* [입력](https://github.com/onart/OAGLE/wiki/입력)
 * (추가 중)
 
 ## 연관 소스
