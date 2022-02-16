@@ -7,7 +7,8 @@ C++ x86 게임 엔진
 ## 문서 항목
 * 프로그램 구조 및 기능
 * 기본 사용법(응용 계층)
-* 수학 모듈
+* 벡터/행렬/사원수 모듈
+* 난수 모듈
 * [오디오 재생 모듈](https://github.com/onart/OAGLE/wiki/오디오-재생-모듈)
 * 카메라
 * [입력](https://github.com/onart/OAGLE/wiki/입력)
