@@ -31,7 +31,11 @@ C++ x86 게임 엔진
 > * GLFW: zlib/libpng. acknowledgement 작성은 권장되지만 필수가 아님
 > * GLAD: MIT 라이센스, Khronos 스펙 Apache, 기타 MIT
 > * PortAudio: MIT 라이센스
-> * FFmpeg: LGPL 2.1 이상에서 선택
+> * FFmpeg: LGPL 2.1 이상에서 선택, 아래 내용을 포함합니다.
+>> ffmpeg에서 배포하는 소스를 가지고 있는 상태에서 x64(또는 x86) native tools command prompt for VS 2022에서 MSYS2 실행(use-full-path), cl을 이용해 다음과 같이 구성. \
+configure(실제 configure 경로) --toolchain=msvc --arch=x86 --disable-programs --disalbe-static --enable-shared \
+ffmpeg 원본 소스 공개의 의무도 있는데 링크로 대체 (실제 사용 버전: 2022.1.21 13:12) https://github.com/FFmpeg/FFmpeg/tree/7247a6fed8de9c2162ed408682e095f0b7f19350
+
 
 > 무슨 말인지 모르겠는 경우, 여기에 해당하는 코드(모두 externals 폴더에 있음) 파일을 수정하지 않으면서, 바이너리(프로그램) 형태로 배포할 때 프로그램 안에 이 저작자 및 라이센스를 명시하면 됩니다.
 
