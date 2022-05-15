@@ -12,7 +12,7 @@ C++ x86 게임 엔진
 * [오디오 재생 모듈](https://github.com/onart/OAGLE/wiki/오디오-재생-모듈)
 * [카메라](https://github.com/onart/OAGLE/wiki/카메라)
 * [입력](https://github.com/onart/OAGLE/wiki/입력)
-* UI 개체
+* [UI 개체](https://github.com/onart/OAGLE/wiki/UI-%EA%B0%9C%EC%B2%B4)
 * (추가 중)
 * 인덱스
 
