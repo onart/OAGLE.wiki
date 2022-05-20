@@ -6,7 +6,7 @@ C++ x86 게임 엔진
 
 ## 문서 항목
 * [프로그램 구조 및 기능](https://github.com/onart/OAGLE/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EA%B5%AC%EC%A1%B0-%EB%B0%8F-%EA%B8%B0%EB%8A%A5)
-* 기본 사용법(응용 계층)
+* [기본 사용법(응용 계층)](https://github.com/onart/OAGLE/wiki/%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95(%EC%9D%91%EC%9A%A9-%EA%B3%84%EC%B8%B5))
 * [벡터/행렬/사원수 모듈](https://github.com/onart/OAGLE/wiki/%EB%B2%A1%ED%84%B0-%ED%96%89%EB%A0%AC-%EC%82%AC%EC%9B%90%EC%88%98-%EB%AA%A8%EB%93%88)
 * [난수 모듈](https://github.com/onart/OAGLE/wiki/%EB%82%9C%EC%88%98-%EB%AA%A8%EB%93%88)
 * [오디오 재생 모듈](https://github.com/onart/OAGLE/wiki/오디오-재생-모듈)
