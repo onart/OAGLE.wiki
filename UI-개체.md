@@ -113,8 +113,8 @@
 기본 예시 문자열은 `u"가가\nACCCCC"`입니다. 코드는 다음을 참고하세요.
 ```C++
 oastring basee = u"가가\nACCCCC";
-addEntity(new UI::Text("te2", Font::get("arial"), basee, vec2(0.f), 2000, AlignH::LEFT, AlignV::TOP, 0.3f));
-addEntity(new UI::Text("te3", Font::get("arial"), basee, vec4(0, 0, 1, 1), 2000, false, AlignH::LEFT, 1.0f));
+addEntity(new UI::Text("te2", Font::get("함초롬바탕"), basee, vec2(0.f), 2000, AlignH::LEFT, AlignV::TOP, 0.3f));
+addEntity(new UI::Text("te3", Font::get("함초롬바탕"), basee, vec4(0, 0, 1, 1), 2000, false, AlignH::LEFT, 1.0f));
 ```
 이렇게 생겼으며 위쪽의 글씨가 `te3`, 아래쪽 글씨가 `te2`입니다.
 
