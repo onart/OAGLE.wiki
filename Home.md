@@ -23,17 +23,19 @@ C++ x86 게임 엔진
 * [GLAD](https://glad.dav1d.de/): GL 라이브러리에 대하여 공통 이름으로 접근하도록 C/C++ 바인딩합니다. 여러 플랫폼을 대상으로 하려는 경우, GLAD를 다른 버전으로 만들어 파일을 교체해야 합니다.
 * [PortAudio](http://www.portaudio.com/): 음성 출력 장치를 찾아 PCM 데이터를 재생합니다.
 * [FFmpeg](https://www.ffmpeg.org/): 오디오 데이터 해독/리샘플링을 합니다.
+* [libvorbis](https://xiph.org/vorbis/): vorbis에 한하여 오디오 데이터 해독을 합니다.
 * [Cyclone](https://github.com/idmillington/cyclone-physics): Ian Millington의 물리 엔진입니다. 코드는 직접적으로는 사용되지 않을 것이며 그의 저서를 참고하여 작성됩니다.
 
 ## 라이센스
 * 이 프로젝트는 **MIT 라이센스**를 채택했으며, 이에 따라 무상으로 무제한적 상업적 이용/복제/수정/배포가 가능하며 이용 시에도 코드를 공개할 필요가 없습니다. 사용한 코드를 함께 배포할 경우에는 리포지토리 루트 디렉토리의 LICENSE 파일의 내용이 해당 소스에 주석으로 들어가면 되고(이미 들어가 있음) 이것의 전체/부분을 사용하여 바이너리 소프트웨어 형태로 배포 시 소프트웨어 안에 저작권자 및 LICENSE 파일의 내용을 포함하면 됩니다.
 * 원시코드/바이너리 배포 시 이 프로젝트에서 이용한 외부 라이브러리의 라이센스들도 준수해야 합니다. **"무상으로~" 부분은 여전히 유효합니다.**
-> * ASSIMP: BSD + 이를 이용한 소프트웨어 배포 시 ASSIMP 개발진을 끼워넣어 홍보할 수 없음
+> * ASSIMP: BSD 3조항
 > * stb: 퍼블릭 도메인 혹은 MIT 라이센스 중 선택
 > * GLFW: zlib/libpng. acknowledgement 작성은 권장되지만 필수가 아님
 > * GLAD: MIT 라이센스, Khronos 스펙 Apache, 기타 MIT
 > * PortAudio: MIT 라이센스
 > * Cyclone: MIT 라이센스
+> * libvorbis: BSD 3조항
 > * FFmpeg: LGPL 2.1 이상에서 선택, 아래 내용을 포함합니다.
 >> ffmpeg에서 배포하는 소스를 가지고 있는 상태에서 x64(또는 x86) native tools command prompt for VS 2022에서 MSYS2 실행(use-full-path), cl을 이용해 다음과 같이 구성. \
 configure(실제 configure 경로) --toolchain=msvc --arch=x86 --disable-programs --disalbe-static --enable-shared \
